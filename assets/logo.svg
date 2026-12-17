@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square badge with ~12% transparent margin baked in -->
+  <rect x="14" y="14" width="100" height="100" rx="24" fill="url(#bgGrad)"/>
+  <!-- Ascending step bars -->
+  <rect x="30" y="78" width="20" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.72"/>
+  <rect x="46" y="58" width="28" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="64" y="38" width="34" height="12" rx="6" fill="#FFFFFF"/>
+  <!-- Verification checkmark node at bottom-right -->
+  <circle cx="88" cy="84" r="14" fill="#FFFFFF"/>
+  <path d="M81.5 84.2L86 88.7L95 79.7" stroke="#0F766E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "step-by-step-guide",
+  "displayName": "Step-by-Step Guide",
+  "version": "1.0.0",
+  "author": "marknguyen-dev-eng",
+  "homepage": "https://github.com/marknguyen-dev-eng/step-by-step-guide",
+  "repository": "https://github.com/marknguyen-dev-eng/step-by-step-guide",
+  "description": "Guides you step by step through any task (coding, CLI/system setup, learning tools, or workflows) with an upfront roadmap, chunked actionable sections, clear verification checkpoints, read-only inspection, direct troubleshooting, and a wrap-up cheatsheet.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "教我一步步設定 Git 並推送第一個專案到 GitHub",
+    "我想自己學用 Docker，帶我一步步跑起第一個 container",
+    "Walk me through building a small Python CLI tool step by step"
+  ]
+}
